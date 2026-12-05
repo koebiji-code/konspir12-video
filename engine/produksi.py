@@ -46,9 +46,37 @@ def cmd_prep(job):
     d = probe_dur(f'{job.out}/vo.wav'); total = math.ceil(INTRO + d + GAP_END + OUTRO)
     print(json.dumps({'file_vo': [os.path.basename(f) for f in files], 'durasi_vo': round(d, 2), 'durasi_video': total, 'menit': round(total / 60, 2)}))
 
+def naskah_sections(md):
+    """{'HOOK': teks sebelum ## pertama, 'BAB 1': ..., 'PENUTUP': ...} (kunci = judul sebelum '—')."""
+    import re
+    parts = re.split(r'\n## ', '\n' + md.split('\n', 1)[1] if md.startswith('# ') else '\n' + md)
+    out = {'HOOK': parts[0]}
+    for p in parts[1:]:
+        head, _, body = p.partition('\n'); out[head.split('—')[0].split(' - ')[0].strip().upper()] = body
+    return out
+
 def cmd_align(job):
+    """Tanpa vo_map.json: naskah.md utuh vs vo.wav.
+    Dengan vo_map.json ({"01.wav": {"bagian": ["HOOK"], "awalan": "judul yang dibaca"}, ...}):
+    tiap file VO di-align terhadap bagiannya sendiri lalu digabung (jauh lebih akurat; bab yang
+    tidak direkam cukup tidak dicantumkan)."""
     import align
-    print(align.run(os.path.join(job.d, 'naskah.md'), f'{job.out}/vo.wav', f'{job.out}/words.json'))
+    mp = os.path.join(job.d, 'vo_map.json')
+    if not os.path.exists(mp):
+        print(align.run(os.path.join(job.d, 'naskah.md'), f'{job.out}/vo.wav', f'{job.out}/words.json')); return
+    vmap = json.load(open(mp, encoding='utf-8')); secs = naskah_sections(open(os.path.join(job.d, 'naskah.md'), encoding='utf-8').read())
+    parts = sorted(glob.glob(f'{job.out}/part*.wav')); names = sorted(vmap)
+    if len(parts) != len(names): raise SystemExit(f'vo_map.json punya {len(names)} file, prep menghasilkan {len(parts)} part')
+    words, off, rep = [], 0.0, []
+    for nm, p in zip(names, parts):
+        e = vmap[nm]; txt = '# x\n' + (e.get('awalan', '') + '\n\n' if e.get('awalan') else '') + '\n\n'.join(secs[s.upper()] for s in e['bagian'])
+        tmd = f'{job.out}/teks_{nm}.md'; open(tmd, 'w', encoding='utf-8').write(txt)
+        r = align.run(tmd, p, f'{job.out}/words_{nm}.json'); w = json.load(open(f'{job.out}/words_{nm}.json'))
+        words += [(a, b + off, c + off) for a, b, c in w['words']]; rep.append((nm, f"{r['forced_aligned']}/{r['kalimat']}"))
+        off += probe_dur(p) + 0.45
+    dur = probe_dur(f'{job.out}/vo.wav')
+    json.dump({'duration': dur, 'words': words}, open(f'{job.out}/words.json', 'w'), ensure_ascii=False)
+    print({'per_file': rep, 'kata': len(words), 'durasi_vo': round(dur, 2)})
 
 def load_tl(job):
     w = json.load(open(f'{job.out}/words.json')); return Timeline(w['words'], w['duration'])

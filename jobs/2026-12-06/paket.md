@@ -1,5 +1,5 @@
 # Paket — Pendaratan di Bulan Palsu?
-Tayang: Minggu, 6 Desember 2026, 18.30 WIB · Perkiraan durasi video: ±11 menit (gaya santai)
+Tayang: Minggu, 6 Desember 2026, 18.30 WIB · Durasi video: 10:29 (gaya santai; BAB 1 tidak direkam, dilewati)
 
 ## Opsi judul
 1. Pendaratan di Bulan PALSU? Kita Bongkar Semua Buktinya
@@ -11,7 +11,14 @@ Tahun 1969, ratusan juta orang menonton manusia pertama menginjak Bulan. Tapi sa
 
 Menurutmu, kenapa teori ini masih dipercaya? FAKTA ATAU KONSPIRASI? Tulis di kolom komentar 👇
 
-(Chapter/timestamp ditambahkan otomatis saat produksi.)
+0:00 Intro
+0:05 Pendaratan di Bulan palsu?
+0:58 Awal mula teorinya
+2:47 5 "bukti" versi konspirasi
+4:02 Jawaban sains
+5:56 Bukti yang gak bisa dipalsuin
+7:51 Kenapa teorinya gak pernah mati?
+9:16 Fakta atau konspirasi?
 
 Sumber:
 - Gallup, "Did Men Really Land on the Moon?" (survei Juli 1999)

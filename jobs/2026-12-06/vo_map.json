@@ -1,0 +1,9 @@
+{
+ "01.wav": {"bagian": ["HOOK"], "awalan": "Pendaratan di Bulan palsu?"},
+ "02.wav": {"bagian": ["BAB 2"], "awalan": "Awal mula teorinya."},
+ "03.wav": {"bagian": ["BAB 3"], "awalan": "Kita lanjut ke bukti versi konspirasinya nih."},
+ "04.wav": {"bagian": ["BAB 4"], "awalan": "Tapi jawaban sains seperti ini."},
+ "05.wav": {"bagian": ["BAB 5"], "awalan": "Bukti yang gak bisa dipalsuin."},
+ "06.wav": {"bagian": ["BAB 6"], "awalan": "Nah, tapi kenapa teorinya gak pernah mati?"},
+ "07.wav": {"bagian": ["PENUTUP"], "awalan": "Fakta atau konspirasi?"}
+}

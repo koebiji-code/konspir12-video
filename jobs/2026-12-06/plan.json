@@ -1,0 +1,1466 @@
+{
+ "title": "Pendaratan di Bulan Palsu?",
+ "sources": "NASA, LRO (2009-2012), ISRO Chandrayaan-2, KARI Danuri, Gallup (1999)",
+ "scenes": [
+  {
+   "type": "hook",
+   "start": "pendaratan di bulan",
+   "image": "gambar/bulan.png",
+   "lines": [
+    {
+     "text": "PENDARATAN DI BULAN",
+     "style": "kicker"
+    },
+    {
+     "text": "PALSU?",
+     "style": "big",
+     "cue": "palsu"
+    },
+    {
+     "text": "20 JULI 1969",
+     "style": "accent",
+     "cue": "dua puluh juli"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "start": "ratusan juta",
+   "image": "gambar/tv.png",
+   "caption": "SIARAN LANGSUNG",
+   "lines": [
+    {
+     "text": "RATUSAN JUTA PENONTON",
+     "style": "title"
+    },
+    {
+     "text": "TV HITAM PUTIH",
+     "style": "accent",
+     "cue": "tv hitam"
+    }
+   ]
+  },
+  {
+   "type": "image_full",
+   "start": "terus ada satu",
+   "image": "gambar/pendarat.png",
+   "lines": [
+    {
+     "text": "BOOM!",
+     "style": "big",
+     "cue": "boom"
+    },
+    {
+     "text": "LANGKAH PERTAMA DI BULAN",
+     "style": "accent",
+     "cue": "kaki manusia"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "start": "tapi tunggu dulu",
+   "char": "KAGET",
+   "bg": "red",
+   "stamp": {
+    "text": "SANDIWARA?",
+    "cue": "sandiwara",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "text": "MASIH ADA YANG YAKIN",
+     "style": "title",
+     "cue": "masih ada"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "start": "katanya direkam",
+   "char": "BERTANYA",
+   "lines": [
+    {
+     "text": "KATANYA...",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "Direkam di studio rahasia",
+     "cue": "studio rahasia"
+    },
+    {
+     "text": "Disutradarai orang Hollywood",
+     "cue": "disutradarai"
+    },
+    {
+     "text": "Dirahasiain ribuan orang",
+     "cue": "dirahasiain"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "nah di video",
+   "char": "NGASIH_TAHU",
+   "bg": "stars",
+   "lines": [
+    {
+     "text": "TEORI KONSPIRASI",
+     "style": "kicker"
+    },
+    {
+     "text": "PALING TERKENAL SEDUNIA",
+     "style": "title",
+     "cue": "paling terkenal"
+    },
+    {
+     "text": "KITA BONGKAR DARI AWAL",
+     "style": "accent",
+     "cue": "dari awal"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "kita dengerin dulu",
+   "char": "IDE",
+   "items": [
+    {
+     "text": "ARGUMEN",
+     "sub": "VERSI KONSPIRASI",
+     "cue": "argumen mereka",
+     "color": "red"
+    },
+    {
+     "text": "BUKTI",
+     "sub": "KITA TES SATU-SATU",
+     "cue": "pakai bukti",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "dan di bagian akhir",
+   "char": "IDE",
+   "char_cues": [
+    {
+     "cue": "jangan di skip",
+     "char": "YES"
+    }
+   ],
+   "lines": [
+    {
+     "text": "DI AKHIR VIDEO",
+     "style": "kicker"
+    },
+    {
+     "text": "1 BUKTI",
+     "style": "big",
+     "cue": "satu bukti"
+    },
+    {
+     "text": "BISA DICEK NEGARA LAIN",
+     "style": "accent",
+     "cue": "negara lain"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "start": "awal mula teorinya",
+   "number": "01",
+   "title": "AWAL MULA TEORINYA",
+   "char": "BERTANYA"
+  },
+  {
+   "type": "text",
+   "start": "dia baru lahir",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "TEORINYA BARU LAHIR",
+     "style": "title"
+    },
+    {
+     "text": "BEBERAPA TAHUN KEMUDIAN",
+     "style": "accent",
+     "cue": "beberapa tahun"
+    }
+   ]
+  },
+  {
+   "type": "document",
+   "start": "tahun seribu sembilan ratus tujuh puluh enam",
+   "doc_title": "KITA GAK PERNAH KE BULAN",
+   "stamp": {
+    "text": "TERBIT 1976",
+    "cue": "judulnya",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "text": "1976",
+     "style": "big"
+    },
+    {
+     "text": "BILL KAYSING",
+     "style": "title",
+     "cue": "bill kaysing"
+    },
+    {
+     "text": "NERBITIN BUKU SENDIRI",
+     "style": "body",
+     "cue": "nerbitin"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "kaysing ini dulu",
+   "char": "NGASIH_TAHU",
+   "items": [
+    {
+     "text": "PENULIS TEKNIS",
+     "sub": "PERUSAHAAN MESIN ROKET",
+     "cue": "penulis teknis",
+     "color": "amber"
+    },
+    {
+     "text": "BUKAN",
+     "sub": "ILMUWAN ROKET",
+     "cue": "bukan ilmuwan",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "start": "di bukunya dia",
+   "char": "BERTANYA",
+   "quote": "Peluang berhasilnya kecil banget, mending dipalsuin aja.",
+   "by": "inti klaim Bill Kaysing",
+   "cue": "peluang"
+  },
+  {
+   "type": "text",
+   "start": "dua tahun kemudian",
+   "char": "KAGET",
+   "bg": "red",
+   "lines": [
+    {
+     "text": "FILM 1978",
+     "style": "kicker"
+    },
+    {
+     "text": "CAPRICORN ONE",
+     "style": "big",
+     "cue": "capricorn"
+    },
+    {
+     "text": "MISI KE MARS DIREKAM DI STUDIO",
+     "style": "body",
+     "cue": "misi ke mars"
+    },
+    {
+     "text": "FIKSI, TAPI NEMPEL DI KEPALA",
+     "style": "accent",
+     "cue": "idenya nempel"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "start": "terus datang televisi",
+   "image": "gambar/tv.png",
+   "caption": "FEBRUARI 2001",
+   "lines": [
+    {
+     "text": "DOKUMENTER TV",
+     "style": "kicker"
+    },
+    {
+     "text": "BENERAN MENDARAT DI BULAN?",
+     "style": "title",
+     "cue": "apakah kita"
+    },
+    {
+     "text": "DITONTON JUTAAN ORANG",
+     "style": "accent",
+     "cue": "jutaan orang"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "teori yang tadinya",
+   "char": "KAGET",
+   "bg": "grid",
+   "lines": [
+    {
+     "text": "DARI SEGELINTIR ORANG",
+     "style": "body",
+     "cue": "segelintir"
+    },
+    {
+     "text": "JADI OBROLAN DI MANA-MANA",
+     "style": "title",
+     "cue": "bahan obrolan"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "start": "terus seberapa banyak",
+   "from": 0,
+   "to": 6,
+   "suffix": "%",
+   "cue": "enam persen",
+   "cue_end": "palsu",
+   "char": "BERTANYA",
+   "char_cues": [
+    {
+     "cue": "lima persen",
+     "char": "KAGET"
+    }
+   ],
+   "lines": [
+    {
+     "text": "SURVEI GALLUP 1999",
+     "style": "kicker"
+    },
+    {
+     "text": "ORANG AMERIKA YAKIN PALSU",
+     "style": "body",
+     "cue": "yakin"
+    },
+    {
+     "text": "+5% MASIH RAGU",
+     "style": "accent",
+     "cue": "lima persen"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "di negara lain",
+   "char": "KAGET",
+   "bg": "amber",
+   "lines": [
+    {
+     "text": "DI NEGARA LAIN?",
+     "style": "kicker"
+    },
+    {
+     "text": "ANGKANYA LEBIH TINGGI",
+     "style": "title",
+     "cue": "lebih tinggi"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "belum lagi gosip",
+   "char": "KAGET",
+   "bg": "stars",
+   "lines": [
+    {
+     "text": "GOSIP PALING SPESIFIK",
+     "style": "kicker"
+    },
+    {
+     "text": "YANG NGEREKAM:",
+     "style": "body",
+     "cue": "ngerekam"
+    },
+    {
+     "text": "STANLEY KUBRICK?",
+     "style": "big",
+     "cue": "stanley kubrick"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "start": "kenapa kubrick",
+   "char": "BERTANYA",
+   "lines": [
+    {
+     "text": "KENAPA KUBRICK?",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "1968",
+     "sub": "FILM FIKSI ILMIAH",
+     "cue": "setahun sebelum"
+    },
+    {
+     "text": "1969",
+     "sub": "APOLLO 11",
+     "cue": "apollo sebelas"
+    },
+    {
+     "text": "???",
+     "sub": "JADI TERSANGKA",
+     "cue": "tersangka"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "start": "sempat juga beredar",
+   "char": "MARAH",
+   "char_cues": [
+    {
+     "cue": "zonk",
+     "char": "YES"
+    }
+   ],
+   "stamp": {
+    "text": "PALSU",
+    "cue": "videonya palsu",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "text": "VIDEO PENGAKUAN KUBRICK",
+     "style": "title",
+     "cue": "pengakuan"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "start": "kita lanjut ke",
+   "number": "02",
+   "title": "VERSI KONSPIRASI",
+   "char": "NGASIH_TAHU"
+  },
+  {
+   "type": "text",
+   "start": "oke sekarang kita",
+   "char": "IDE",
+   "bg": "red",
+   "lines": [
+    {
+     "text": "PANGGUNG BUAT",
+     "style": "kicker"
+    },
+    {
+     "text": "TIM KONSPIRASI",
+     "style": "title",
+     "cue": "tim konspirasi"
+    },
+    {
+     "text": "5 ARGUMEN FAVORIT",
+     "style": "big",
+     "cue": "lima argumen"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "start": "pertama benderanya berkibar",
+   "image": "gambar/bendera_polos.png",
+   "lines": [
+    {
+     "text": "ARGUMEN #1",
+     "style": "kicker"
+    },
+    {
+     "text": "BENDERANYA BERKIBAR",
+     "style": "title",
+     "cue": "benderanya"
+    },
+    {
+     "text": "PADAHAL GAK ADA ANGIN?",
+     "style": "accent",
+     "cue": "gak ada angin"
+    }
+   ],
+   "caption": "FOTO APOLLO"
+  },
+  {
+   "type": "image",
+   "start": "kedua langitnya",
+   "image": "gambar/bulan_gelap.png",
+   "caption": "LANGIT BULAN",
+   "lines": [
+    {
+     "text": "ARGUMEN #2",
+     "style": "kicker"
+    },
+    {
+     "text": "GAK ADA BINTANG",
+     "style": "title",
+     "cue": "gak ada bintang"
+    },
+    {
+     "text": "HITAM PEKAT",
+     "style": "accent",
+     "cue": "hitam pekat"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "ketiga bayangannya aneh",
+   "char": "BERTANYA",
+   "bg": "grid",
+   "lines": [
+    {
+     "text": "ARGUMEN #3",
+     "style": "kicker"
+    },
+    {
+     "text": "BAYANGAN GAK SEJAJAR",
+     "style": "title",
+     "cue": "gak sejajar"
+    },
+    {
+     "text": "LEBIH DARI 1 LAMPU?",
+     "style": "accent",
+     "cue": "lebih dari"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "start": "keempat radiasi",
+   "char": "KAGET",
+   "bg": "amber",
+   "stamp": {
+    "text": "MEMATIKAN?",
+    "cue": "mematikan",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "text": "ARGUMEN #4",
+     "style": "kicker"
+    },
+    {
+     "text": "SABUK RADIASI VAN ALLEN",
+     "style": "title",
+     "cue": "van allen"
+    }
+   ]
+  },
+  {
+   "type": "image_full",
+   "start": "dan kelima kawahnya",
+   "image": "gambar/pendarat.png",
+   "lines": [
+    {
+     "text": "ARGUMEN #5",
+     "style": "kicker"
+    },
+    {
+     "text": "KAWAHNYA KE MANA?",
+     "style": "title",
+     "cue": "kawahnya"
+    },
+    {
+     "text": "TANAH HAMPIR RATA",
+     "style": "accent",
+     "cue": "hampir rata"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "jujur aja kalau",
+   "char": "KAGET",
+   "char_cues": [
+    {
+     "cue": "tapi tenang",
+     "char": "IDE"
+    }
+   ],
+   "lines": [
+    {
+     "text": "WAJAR KALAU RAGU",
+     "style": "title",
+     "cue": "wajar"
+    },
+    {
+     "text": "TAPI KITA TES SATU-SATU",
+     "style": "accent",
+     "cue": "tapi tenang"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "start": "tapi jawaban sains",
+   "number": "03",
+   "title": "JAWABAN SAINS",
+   "char": "IDE"
+  },
+  {
+   "type": "image",
+   "start": "soal bendera bendera",
+   "image": "gambar/bendera.png",
+   "caption": "TONGKAT HORIZONTAL",
+   "lines": [
+    {
+     "text": "JAWABAN #1",
+     "style": "kicker"
+    },
+    {
+     "text": "ADA TONGKAT DI ATASNYA",
+     "style": "title",
+     "cue": "tongkat horizontal"
+    },
+    {
+     "text": "LIPATAN BEKAS DILIPAT",
+     "style": "accent",
+     "cue": "lipatannya"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "dan kalau kalian nonton",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "BENDERA CUMA GERAK",
+     "style": "body"
+    },
+    {
+     "text": "PAS DIPEGANG ASTRONOT",
+     "style": "title",
+     "cue": "megang"
+    },
+    {
+     "text": "DILEPAS? DIEM.",
+     "style": "accent",
+     "cue": "dilepas"
+    },
+    {
+     "text": "GAK ADA UDARA YANG NGEREM",
+     "style": "small",
+     "cue": "ngerem"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "soal bintang ini",
+   "char": "IDE",
+   "lines": [
+    {
+     "text": "JAWABAN #2: URUSAN KAMERA",
+     "style": "body"
+    }
+   ],
+   "items": [
+    {
+     "text": "TERANG",
+     "sub": "PERMUKAAN BULAN",
+     "cue": "terang",
+     "color": "amber"
+    },
+    {
+     "text": "REDUP",
+     "sub": "CAHAYA BINTANG",
+     "cue": "redup",
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "coba deh kalian",
+   "char": "IDE",
+   "bg": "stars",
+   "lines": [
+    {
+     "text": "COBA SENDIRI",
+     "style": "kicker"
+    },
+    {
+     "text": "FOTO LAMPU JALAN",
+     "style": "title",
+     "cue": "lampu jalan"
+    },
+    {
+     "text": "BINTANGNYA ILANG",
+     "style": "accent",
+     "cue": "pasti ilang"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "start": "soal bayangan permukaan",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "JAWABAN #3: PERMUKAAN GAK RATA",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "Ada bukit",
+     "cue": "ada bukit"
+    },
+    {
+     "text": "Ada lubang",
+     "cue": "ada lubang"
+    },
+    {
+     "text": "Ada lereng",
+     "cue": "ada lereng"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "ditambah efek perspektif",
+   "char": "IDE",
+   "char_cues": [
+    {
+     "cue": "satu matahari",
+     "char": "YES"
+    }
+   ],
+   "lines": [
+    {
+     "text": "+ EFEK PERSPEKTIF KAMERA",
+     "style": "title"
+    },
+    {
+     "text": "1 MATAHARI UDAH CUKUP",
+     "style": "accent",
+     "cue": "satu matahari"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "soal radiasi sabuk",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "JAWABAN #4: NYATA, TAPI...",
+     "style": "body",
+     "cue": "memang nyata"
+    }
+   ],
+   "items": [
+    {
+     "text": "SEBENTAR",
+     "sub": "DOSIS KECIL",
+     "cue": "seberapa lama",
+     "color": "green"
+    },
+    {
+     "text": "LAMA",
+     "sub": "BARU BAHAYA",
+     "cue": "nongkrong",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "start": "pesawat apollo lewatnya",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "KENAPA AMAN?",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "Lewatnya ngebut",
+     "cue": "ngebut"
+    },
+    {
+     "text": "Jalurnya dipilih",
+     "cue": "jalurnya"
+    },
+    {
+     "text": "Pakai alat ukur radiasi",
+     "cue": "alat pengukur"
+    },
+    {
+     "text": "Dosis ≈ beberapa kali rontgen",
+     "cue": "rontgen"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "start": "bahkan james van",
+   "char": "YES",
+   "quote": "Omong kosong.",
+   "by": "James Van Allen, penemu sabuk radiasi itu",
+   "cue": "omong kosong"
+  },
+  {
+   "type": "image",
+   "start": "terakhir soal kawah",
+   "image": "gambar/pendarat.png",
+   "caption": "MESIN DIKECILIN",
+   "lines": [
+    {
+     "text": "JAWABAN #5",
+     "style": "kicker"
+    },
+    {
+     "text": "MESIN GAK FULL",
+     "style": "title",
+     "cue": "gak dinyalain"
+    },
+    {
+     "text": "TURUN PELAN-PELAN",
+     "style": "accent",
+     "cue": "pelan pelan"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "di bulan juga gak",
+   "char": "IDE",
+   "bg": "grid",
+   "lines": [
+    {
+     "text": "GAK ADA UDARA",
+     "style": "title",
+     "cue": "udara"
+    },
+    {
+     "text": "CUMA NIUP DEBU TIPIS",
+     "style": "accent",
+     "cue": "niup"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "lima argumen lima jawaban",
+   "char": "YES",
+   "lines": [
+    {
+     "text": "SKOR SEMENTARA",
+     "style": "kicker"
+    }
+   ],
+   "items": [
+    {
+     "text": "5",
+     "sub": "SAINS",
+     "cue": "sains lima",
+     "color": "green"
+    },
+    {
+     "text": "0",
+     "sub": "KONSPIRASI",
+     "cue": "konspirasi nol",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "start": "bukti yang gak bisa",
+   "number": "04",
+   "title": "GAK BISA DIPALSUIN",
+   "char": "NGASIH_TAHU"
+  },
+  {
+   "type": "text",
+   "start": "pertanyaan yang lebih",
+   "char": "BERTANYA",
+   "char_cues": [
+    {
+     "cue": "jawabannya ada",
+     "char": "IDE"
+    }
+   ],
+   "lines": [
+    {
+     "text": "PERTANYAAN PENTINGNYA",
+     "style": "kicker"
+    },
+    {
+     "text": "BUKTI YANG GAK BISA DIBIKIN DI STUDIO?",
+     "style": "title",
+     "cue": "gak mungkin"
+    },
+    {
+     "text": "ADA. BANYAK BANGET!",
+     "style": "accent",
+     "cue": "jawabannya ada"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "start": "pertama batu bulan",
+   "from": 0,
+   "to": 382,
+   "suffix": " KG",
+   "cue": "tiga ratus",
+   "cue_end": "debu",
+   "char": "KAGET",
+   "lines": [
+    {
+     "text": "BUKTI #1: BATU BULAN",
+     "style": "kicker"
+    },
+    {
+     "text": "DIBAWA PULANG MISI APOLLO",
+     "style": "body",
+     "cue": "bawa pulang"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "sampelnya udah diteliti",
+   "char": "NGASIH_TAHU",
+   "bg": "paper",
+   "lines": [
+    {
+     "text": "DITELITI ILMUWAN DUNIA",
+     "style": "title",
+     "cue": "ilmuwan"
+    },
+    {
+     "text": "KOMPOSISI BEDA DARI BATU BUMI",
+     "style": "body",
+     "cue": "komposisinya"
+    },
+    {
+     "text": "GAK BISA DIBIKIN TAHUN 60-AN",
+     "style": "accent",
+     "cue": "laboratorium"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "start": "kedua cermin di",
+   "image": "gambar/laser.png",
+   "caption": "LASER BUMI - BULAN",
+   "lines": [
+    {
+     "text": "BUKTI #2",
+     "style": "kicker"
+    },
+    {
+     "text": "CERMIN DI BULAN",
+     "style": "title",
+     "cue": "cermin pemantul"
+    },
+    {
+     "text": "APOLLO 11, 14, 15",
+     "style": "accent",
+     "cue": "apollo sebelas"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "nangkep pantulannya",
+   "char": "BERTANYA",
+   "bg": "stars",
+   "lines": [
+    {
+     "text": "UKUR JARAK BULAN SUPER AKURAT",
+     "style": "title",
+     "cue": "ngukur jarak"
+    },
+    {
+     "text": "STUDIO FILM MANA YANG BISA?",
+     "style": "accent",
+     "cue": "studio film"
+    }
+   ]
+  },
+  {
+   "type": "image_full",
+   "start": "ketiga foto dari orbit",
+   "image": "gambar/orbit.png",
+   "lines": [
+    {
+     "text": "BUKTI #3: FOTO DARI ORBIT",
+     "style": "kicker"
+    },
+    {
+     "text": "LUNAR RECONNAISSANCE ORBITER",
+     "style": "title",
+     "cue": "lunar reconnaissance"
+    },
+    {
+     "text": "6 LOKASI APOLLO",
+     "style": "accent",
+     "cue": "keenam lokasi"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "start": "di fotonya kelihatan",
+   "char": "YES",
+   "lines": [
+    {
+     "text": "KELIHATAN DARI ORBIT",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "Pesawat pendarat",
+     "cue": "bawah pesawat"
+    },
+    {
+     "text": "Alat-alat ilmiah",
+     "cue": "alat alat"
+    },
+    {
+     "text": "Jejak kaki astronot",
+     "cue": "jejak kaki"
+    },
+    {
+     "text": "Bekas roda mobil bulan",
+     "cue": "bekas roda"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "start": "tahun dua ribu dua belas",
+   "image": "gambar/bendera.png",
+   "caption": "FOTO LRO 2012",
+   "lines": [
+    {
+     "text": "BENDERA MASIH BERDIRI",
+     "style": "title",
+     "cue": "masih berdiri"
+    },
+    {
+     "text": "KECUALI APOLLO 11",
+     "style": "accent",
+     "cue": "kecuali"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "start": "dan buktinya gak cuma",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "BUKAN CUMA AMERIKA",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "2009",
+     "sub": "NASA - LRO",
+     "cue": "buktinya"
+    },
+    {
+     "text": "2021",
+     "sub": "INDIA - CHANDRAYAAN-2",
+     "cue": "chandrayaan"
+    },
+    {
+     "text": "2023",
+     "sub": "KOREA SELATAN - DANURI",
+     "cue": "korea selatan"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "dan keempat bukti",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "BUKTI #4: MUSUH BEBUYUTAN",
+     "style": "body"
+    }
+   ],
+   "items": [
+    {
+     "text": "AMERIKA",
+     "sub": "MISI APOLLO",
+     "cue": "musuh bebuyutan",
+     "color": "cyan"
+    },
+    {
+     "text": "SOVIET",
+     "sub": "PUNYA STASIUN PELACAK",
+     "cue": "stasiun pelacak",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "start": "punya alasan paling",
+   "char": "BERTANYA",
+   "char_cues": [
+    {
+     "cue": "ensiklopedia",
+     "char": "YES"
+    }
+   ],
+   "bg": "green",
+   "stamp": {
+    "text": "DIAKUI SOVIET",
+    "cue": "sebagai fakta",
+    "color": "green"
+   },
+   "lines": [
+    {
+     "text": "GAK PERNAH DIBONGKAR",
+     "style": "title",
+     "cue": "gak pernah"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "start": "nah tapi kenapa",
+   "number": "05",
+   "title": "GAK PERNAH MATI?",
+   "char": "BERTANYA"
+  },
+  {
+   "type": "timeline",
+   "start": "salah satu jawabannya",
+   "char": "MARAH",
+   "lines": [
+    {
+     "text": "JAWABAN 1: SOAL WAKTU",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "70-AN",
+     "sub": "TEORI TUMBUH",
+     "cue": "tujuh puluhan"
+    },
+    {
+     "text": "VIETNAM",
+     "sub": "PERANG",
+     "cue": "perang vietnam"
+    },
+    {
+     "text": "WATERGATE",
+     "sub": "SKANDAL",
+     "cue": "watergate"
+    },
+    {
+     "text": "CURIGA",
+     "sub": "SAMA SEMUANYA",
+     "cue": "curiga"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "jawaban lainnya soal",
+   "char": "KAGET",
+   "bg": "blue",
+   "lines": [
+    {
+     "text": "JAWABAN 2: SKALA",
+     "style": "kicker"
+    },
+    {
+     "text": "SAKING LUAR BIASANYA",
+     "style": "title",
+     "cue": "saking"
+    },
+    {
+     "text": "LEBIH GAMPANG PERCAYA PALSU",
+     "style": "accent",
+     "cue": "lebih gampang"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "start": "tapi coba pikirin",
+   "from": 0,
+   "to": 400000,
+   "suffix": " ORANG",
+   "cue": "ratusan ribu",
+   "cue_end": "kalau semuanya",
+   "char": "BERTANYA",
+   "lines": [
+    {
+     "text": "PROGRAM APOLLO",
+     "style": "kicker"
+    },
+    {
+     "text": "HARUS TUTUP MULUT SEUMUR HIDUP",
+     "style": "body",
+     "cue": "seumur hidup"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "start": "lebih dari lima puluh",
+   "char": "YES",
+   "stamp": {
+    "text": "0 BOCORAN",
+    "cue": "bocor",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "text": "50+ TAHUN",
+     "style": "title"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "start": "jujur aja nyimpen",
+   "char": "IDE",
+   "quote": "Nyimpen rahasia segede itu lebih mustahil daripada pergi ke Bulan.",
+   "by": "logika sederhana",
+   "cue": "mustahil"
+  },
+  {
+   "type": "text",
+   "start": "dan kadang debat",
+   "char": "KAGET",
+   "bg": "red",
+   "lines": [
+    {
+     "text": "JADI PERSONAL",
+     "style": "kicker",
+     "cue": "personal"
+    },
+    {
+     "text": "2002",
+     "style": "big",
+     "cue": "tahun dua"
+    },
+    {
+     "text": "BART SIBREL NYEGAT BUZZ ALDRIN",
+     "style": "body",
+     "cue": "bart sibrel"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "start": "dia nyebut aldrin",
+   "char": "MARAH",
+   "quote": "Pengecut, pembohong, pencuri!",
+   "by": "tuduhan Bart Sibrel ke Buzz Aldrin",
+   "cue": "pengecut"
+  },
+  {
+   "type": "stamp",
+   "start": "udah umur tujuh",
+   "char": "KAGET",
+   "char_cues": [
+    {
+     "cue": "kekerasan",
+     "char": "BIASA"
+    }
+   ],
+   "stamp": {
+    "text": "BUGH!",
+    "cue": "satu pukulan",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "text": "ALDRIN, 72 TAHUN",
+     "style": "title",
+     "cue": "tujuh puluh dua"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "start": "fakta atau konspirasi jadi",
+   "number": "06",
+   "title": "FAKTA ATAU KONSPIRASI?",
+   "char": "BERTANYA"
+  },
+  {
+   "type": "stamp",
+   "start": "dari semua bukti",
+   "char": "BERTANYA",
+   "char_cues": [
+    {
+     "cue": "enggak",
+     "char": "YES"
+    }
+   ],
+   "bg": "green",
+   "stamp": {
+    "text": "FAKTA",
+    "cue": "enggak",
+    "color": "green"
+   },
+   "lines": [
+    {
+     "text": "JAWABANNYA JELAS",
+     "style": "title"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "start": "argumen tim konspirasi",
+   "char": "NGASIH_TAHU",
+   "lines": [
+    {
+     "text": "KESIMPULANNYA",
+     "style": "accent"
+    }
+   ],
+   "items": [
+    {
+     "text": "Tiap argumen ada jawaban ilmiahnya",
+     "cue": "penjelasan ilmiahnya"
+    },
+    {
+     "text": "Bukti fisik masih bisa dicek",
+     "cue": "bukti fisik"
+    },
+    {
+     "text": "Diakui negara lain",
+     "cue": "negara negara"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "tapi teori ini tetap",
+   "char": "IDE",
+   "bg": "stars",
+   "lines": [
+    {
+     "text": "PELAJARANNYA",
+     "style": "kicker"
+    },
+    {
+     "text": "NANYA ITU BAGUS",
+     "style": "title",
+     "cue": "nanya"
+    },
+    {
+     "text": "RAGU ITU SEHAT",
+     "style": "accent",
+     "cue": "ragu itu"
+    },
+    {
+     "text": "TES PAKAI BUKTI, BUKAN PERASAAN",
+     "style": "body",
+     "cue": "dites"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "start": "soalnya sejarah memang",
+   "char": "NGASIH_TAHU",
+   "items": [
+    {
+     "text": "KONSPIRASI NYATA",
+     "sub": "MEMANG ADA DI SEJARAH",
+     "cue": "konspirasi yang",
+     "color": "amber"
+    },
+    {
+     "text": "PENDARATAN BULAN",
+     "sub": "BUKAN SALAH SATUNYA",
+     "cue": "bukan salah",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "image_full",
+   "start": "malah ini salah",
+   "image": "gambar/bulan.png",
+   "lines": [
+    {
+     "text": "PALING BANYAK DIDOKUMENTASIIN",
+     "style": "title",
+     "cue": "didokumentasiin"
+    },
+    {
+     "text": "SEPANJANG SEJARAH MANUSIA",
+     "style": "accent",
+     "cue": "sepanjang"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "sekarang giliran kalian",
+   "char": "BERTANYA",
+   "char_cues": [
+    {
+     "cue": "tulis di kolom",
+     "char": "NGASIH_TAHU"
+    }
+   ],
+   "lines": [
+    {
+     "text": "GILIRAN KALIAN!",
+     "style": "big"
+    },
+    {
+     "text": "KENAPA TEORI INI MASIH DIPERCAYA?",
+     "style": "body",
+     "cue": "kenapa sih"
+    },
+    {
+     "text": "TULIS DI KOLOM KOMENTAR",
+     "style": "accent",
+     "cue": "kolom komentar"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "start": "dan kalau kalian suka",
+   "char": "YES",
+   "bg": "stars",
+   "lines": [
+    {
+     "text": "SUKA BONGKAR MISTERI?",
+     "style": "kicker"
+    },
+    {
+     "text": "TONTON VIDEO LAINNYA",
+     "style": "title",
+     "cue": "tonton video"
+    },
+    {
+     "text": "DUNIA MENYIMPAN LEBIH BANYAK MISTERI",
+     "style": "accent",
+     "cue": "dunia menyimpan"
+    }
+   ]
+  }
+ ]
+}

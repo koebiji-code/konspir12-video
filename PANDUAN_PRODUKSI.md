@@ -43,6 +43,11 @@ Jalankan dari root repo. `J=jobs/<tanggal-hari-ini>`.
 1. **Cek VO.** Jika `$J/vo/` tidak berisi file audio: kirim notifikasi ke pemilik channel ("VO untuk <judul> belum ada; upload ke jobs/<tanggal>/vo/ lalu minta Claude memproduksi di chat") dan **berhenti**.
 2. `python3 engine/produksi.py prep $J` → catat durasi. Bila durasi video > 15 menit, **berhenti** dan beri tahu pemilik (batas Buffer/YouTube tanpa verifikasi 15 menit).
 3. `python3 engine/produksi.py align $J` → pastikan `forced_aligned` ≥ 70% kalimat. Bila jauh di bawah, kemungkinan VO berbeda dari naskah: lanjutkan, tetapi sebutkan di notifikasi.
+   - Bila VO terdiri dari beberapa file per bab, buat `$J/vo_map.json` agar tiap file di-align terhadap bagiannya sendiri (jauh lebih akurat):
+     `{"01.wav": {"bagian": ["HOOK"], "awalan": "judul yang ikut dibaca"}, "02.wav": {"bagian": ["BAB 1"], "awalan": "..."}, ...}`
+     Kunci bagian = `HOOK` atau judul `##` sebelum tanda "—" (mis. `BAB 2`, `PENUTUP`). Bab yang tidak direkam cukup tidak dicantumkan.
+   - Untuk mengecek isi tiap file VO (bab hilang, rekaman dobel, judul ikut dibaca), transkripsikan dengan Whisper offline:
+     `pip install --break-system-packages -q sherpa-onnx` lalu unduh `https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2` (bahasa `id`).
 4. `python3 engine/produksi.py words $J` → baca kata + waktu (detik video).
 5. **Tulis `$J/plan.json`** (lihat spesifikasi di bawah). Lalu `python3 engine/produksi.py validate $J` sampai `error` kosong.
 6. `python3 engine/produksi.py stills $J <8–16 detik pilihan>` → buka `$J/out/stills.png` dengan Read; perbaiki tumpang-tindih/teks terlalu panjang.
