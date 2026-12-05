@@ -1,5 +1,5 @@
 # Paket — Pendaratan di Bulan Palsu?
-Tayang: Minggu, 6 Desember 2026, 18.30 WIB · Perkiraan durasi video: ±10,3–10,7 menit (1.640 kata)
+Tayang: Minggu, 6 Desember 2026, 18.30 WIB · Perkiraan durasi video: ±11 menit (gaya santai)
 
 ## Opsi judul
 1. Pendaratan di Bulan PALSU? Kita Bongkar Semua Buktinya
